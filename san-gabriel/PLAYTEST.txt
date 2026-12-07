@@ -1,0 +1,9 @@
+San Gabriel GitHub Pages playtest
+Publish the contents of this ZIP as the root of the selected GitHub Pages source.
+index.html links to current/ and candidate/. Keep .nojekyll at the publishing root.
+These are standalone HTML builds. A source or asset ZIP is not needed for hosting.
+When replacing HTML, preserve the target slot's IndexedDB name and legacy storage key:
+- Current: san-gabriel-pages-current / sg-pages-current
+- Candidate: san-gabriel-pages-candidate / sg-pages-candidate
+Phone progress is local to its browser. Use the in-game export/restore to transfer a save manually.
+The staged package contains no player saves.
