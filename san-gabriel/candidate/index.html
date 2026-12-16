@@ -1842,7 +1842,7 @@ async function boot() {
   normalize();
   trace('boot');
   Scenery.restore(state.sceneryCalibration);
-  if (ART.dailyPresentation && state.opened) {
+  if (ART.dailyPresentation && state.opened && !ART.musicalRelease) {
     delete state.resting;
     save();
     resumeDaily();
