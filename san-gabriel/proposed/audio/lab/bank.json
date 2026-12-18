@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "compositionSHA256": "df3333aace8c5eef1ed82f2d95489bde241b9720cd51dd5668d04dbe3373c074",
+  "instruments": [
+    {
+      "id": "Nylon guitar",
+      "license": "CC0-1.0",
+      "source": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+      "version": "2019-06-18",
+      "licenseFile": "a2010f343487-LICENSE.txt",
+      "licenseSHA256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "samples": [
+        {
+          "root": 41,
+          "low": 41,
+          "high": 41,
+          "file": "12da0a9f876a3fea.wav",
+          "measuredHz": 87.56261,
+          "sha256": "8e972707393189ed76399688ce489df8754e29bed769c879e796a5d37c2c8116",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/F2.flac",
+          "originalSHA256": "12da0a9f876a3feaa2ec8960f13f1465a3da04d662d1bf5518bab97908411c8a"
+        },
+        {
+          "root": 43,
+          "low": 42,
+          "high": 43,
+          "file": "71e69e5eff738f66.wav",
+          "measuredHz": 98.34035,
+          "sha256": "79b779e03f03d751aa210032e6e7dd0bcc7e8c0ae7dc51eeb1e1c3d5d78b56e1",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/G2.flac",
+          "originalSHA256": "71e69e5eff738f668b4e3e2f53f72de7725fd3b7969339bb44aba8e7c1df78d2"
+        },
+        {
+          "root": 45,
+          "low": 44,
+          "high": 45,
+          "file": "692be630714f5982.wav",
+          "measuredHz": 111.0845,
+          "sha256": "67955555e2d99b6e1621469190629c2ffb1623817c547a90b0a1809d3dd6a021",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/A2.flac",
+          "originalSHA256": "692be630714f59824b612502034b53e9c376374386cb255b81a0bd3c4cdcdd92"
+        },
+        {
+          "root": 47,
+          "low": 46,
+          "high": 47,
+          "file": "fa2881b3cbeec657.wav",
+          "measuredHz": 123.77715,
+          "sha256": "83c71a5b1944ab2e07dc8a792bc0203e0238df4251ece27694b013bc50dd5832",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/B2.flac",
+          "originalSHA256": "fa2881b3cbeec65770890b16f74bcec8c0295952292b52ab3ffe95d130c0e879"
+        },
+        {
+          "root": 48,
+          "low": 48,
+          "high": 48,
+          "file": "eac0fe1fc03225d8.wav",
+          "measuredHz": 132.03951,
+          "sha256": "81abfb6a54c25d17689a0a9b3d4d86e87d42dba0dc859dc20bf9954377eafb10",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/C3.flac",
+          "originalSHA256": "eac0fe1fc03225d81f813667babee072662c101800bc5ad7fb12d9ef3324b986"
+        },
+        {
+          "root": 50,
+          "low": 49,
+          "high": 50,
+          "file": "c4c08268b1147446.wav",
+          "measuredHz": 147.10506,
+          "sha256": "19577c5089857e086a72733a9159c8e12e1bbdfeec57a888452a20e3a4554f22",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/D3.flac",
+          "originalSHA256": "c4c08268b1147446afcd7c872355aa71d03822c12fb1b56c7f275617ab2b01a1"
+        },
+        {
+          "root": 53,
+          "low": 53,
+          "high": 53,
+          "file": "ea752040ff537360.wav",
+          "measuredHz": 174.78532,
+          "sha256": "f39eebadd522a0af4b757ef260ab3b92e02a457cef3af5b3772935676fa69472",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/F3.flac",
+          "originalSHA256": "ea752040ff5373601d41eaf55127b294b5e9f3524f23ddbbd21f1b5edbd0e5ea"
+        },
+        {
+          "root": 55,
+          "low": 55,
+          "high": 55,
+          "file": "d4f3277f48067a3b.wav",
+          "measuredHz": 194.36564,
+          "sha256": "95a95d3b7afcc6e5cd61bb11ef47a924336397bb63c3fa303f85f14cda89c666",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/G3.flac",
+          "originalSHA256": "d4f3277f48067a3b7e1818b34d08eeec66d727101c744554632397aeb7dd844d"
+        },
+        {
+          "root": 57,
+          "low": 57,
+          "high": 57,
+          "file": "08d2e90e80839bdb.wav",
+          "measuredHz": 220.20808,
+          "sha256": "54660f28cb772abdcebe29fe9279be9cd3ad0ad96ef8f97fe59dc3eec4e13a82",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/A3.flac",
+          "originalSHA256": "08d2e90e80839bdb77342d7dcc8a73e0ec8849607d1a750ce433f9e7f0789e06"
+        },
+        {
+          "root": 59,
+          "low": 59,
+          "high": 59,
+          "file": "eb1c29a7ab345357.wav",
+          "measuredHz": 249.30845,
+          "sha256": "1cae38248d8a5941ba45a761e764f082d5d5f788a077c424520e1e81641390a8",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/B3.flac",
+          "originalSHA256": "eb1c29a7ab345357ef5f783c581adc6a0e3c8164b712c723c1716b906567306a"
+        },
+        {
+          "root": 60,
+          "low": 60,
+          "high": 60,
+          "file": "e8fcd63c262ebef3.wav",
+          "measuredHz": 263.1311,
+          "sha256": "03f6896285544061bd88e30561af4eff83da06e5dba119aa489b74bd702f569e",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/C4.flac",
+          "originalSHA256": "e8fcd63c262ebef3e84d1f24242918cc578f8b0db54049ad109815b01d1226f0"
+        },
+        {
+          "root": 61,
+          "low": 61,
+          "high": 61,
+          "file": "fb19d94abb7a70ff.wav",
+          "measuredHz": 280.09935,
+          "sha256": "d15024983e1b5e820f1686b2d8a37cfcf3d0c8bfa7dbaede056a3989fcfb8338",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/C#4.flac",
+          "originalSHA256": "fb19d94abb7a70ff13d4cdd33e27f77dd05f627cf65ee496d0caf1257518bc78"
+        },
+        {
+          "root": 62,
+          "low": 62,
+          "high": 62,
+          "file": "1fe411c50d107374.wav",
+          "measuredHz": 295.02741,
+          "sha256": "2e7581c913061c050093bb29c573de926efd16463a886d85911e6ced51afad63",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/D4.flac",
+          "originalSHA256": "1fe411c50d107374e59bc6a89e6513d32f4608783c8be8c36f0b81fdab5dd321"
+        },
+        {
+          "root": 64,
+          "low": 64,
+          "high": 64,
+          "file": "b8882fbba2b6a9d0.wav",
+          "measuredHz": 329.68922,
+          "sha256": "3a4ba7bcf65ef143f392afdb1d2d53dba4e39fcdcd7f3108f9f6eac8fe06e8ba",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/E4.flac",
+          "originalSHA256": "b8882fbba2b6a9d0cbae02867be4273aa8f0fddd00bc6f3d993dff6c77997246"
+        },
+        {
+          "root": 65,
+          "low": 65,
+          "high": 65,
+          "file": "8d66344aa2f261ae.wav",
+          "measuredHz": 349.79585,
+          "sha256": "484b9e45ca74dce86646cf7e9d87729d9e5441ed4bc744b33d1bbc237d8980d5",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/F4.flac",
+          "originalSHA256": "8d66344aa2f261aec62d984370a39e479f33398be887df30543430fb5812f1e1"
+        },
+        {
+          "root": 67,
+          "low": 67,
+          "high": 67,
+          "file": "5e3423ab0440fe8c.wav",
+          "measuredHz": 392.74367,
+          "sha256": "3ea563cfa5454895e5ed0648d322f6a01c7c565a3d9f763fd23f4460b4b51deb",
+          "bytes": 70638,
+          "originalFile": "sources/SpanishClassicalGuitar-SFZ+FLAC-20190618/samples/G4.flac",
+          "originalSHA256": "5e3423ab0440fe8cc337ada529c2bb1696914e4465b336d3635630b4ea7b4916"
+        }
+      ]
+    },
+    {
+      "id": "Electric bass",
+      "license": "CC0-1.0",
+      "source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+      "version": "2019-09-30",
+      "licenseFile": "a2010f343487-LICENSE.txt",
+      "licenseSHA256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "samples": [
+        {
+          "root": 29,
+          "low": 29,
+          "high": 29,
+          "file": "1ae547465673989b.wav",
+          "measuredHz": 43.78809,
+          "sha256": "b452a7b51170fff5d1c5738ec4dade4d4ed95e58f89cf0884e07173424619359",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/F.flac",
+          "originalSHA256": "1ae547465673989bc6d99a4a109fc39a06bad130f6bfb9e1142cb5cb7e1fbcbf"
+        },
+        {
+          "root": 31,
+          "low": 31,
+          "high": 31,
+          "file": "48c14de530c00536.wav",
+          "measuredHz": 49.26575,
+          "sha256": "45b63f1b23410e9625b59e5a108a91002671f0025af6eff86569c09155effccb",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/G.flac",
+          "originalSHA256": "48c14de530c005366b51a534fd7d3179a8765a4fa3c12dd3194c0eab4f87bb51"
+        },
+        {
+          "root": 33,
+          "low": 33,
+          "high": 33,
+          "file": "c7efb91b6f7a6689.wav",
+          "measuredHz": 55.34152,
+          "sha256": "caab31fb3bdbeb4a9fc364a5ec8db733126ed9fab19b28dd68d8c66c833ad106",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/A.flac",
+          "originalSHA256": "c7efb91b6f7a668939b3237e8ca82955697cc7c6c59736768d02c535169dd7e2"
+        },
+        {
+          "root": 34,
+          "low": 34,
+          "high": 34,
+          "file": "561c1c7dacf11e30.wav",
+          "measuredHz": 58.65735,
+          "sha256": "5164cf8ee11c7b6e860a0cda802bb281b6bb74dea05ed3e5a3910be1152e9a8b",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/A#.flac",
+          "originalSHA256": "561c1c7dacf11e30ad0170cf8dd2027deb81d90b8043fc7fa8935f6be371f0b8"
+        },
+        {
+          "root": 36,
+          "low": 36,
+          "high": 36,
+          "file": "e612eaeec3e502fa.wav",
+          "measuredHz": 65.33743,
+          "sha256": "87ddb80ebff08e759382b186938fd19d005f022ab8fdc15223a157e706d2b77c",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/C.flac",
+          "originalSHA256": "e612eaeec3e502fa6a90382c698b2c4fa41d9ca5ed8f775a9a207beb9609a6f9"
+        },
+        {
+          "root": 38,
+          "low": 38,
+          "high": 38,
+          "file": "bd93958974c455a0.wav",
+          "measuredHz": 73.26158,
+          "sha256": "5e431621e84b90807ece63c28d0fd844f32d20fa222f9d3b8defb8d3b555c728",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/D.flac",
+          "originalSHA256": "bd93958974c455a09d9b887479285535374729a45fb544c8a4bff8206d8158ac"
+        },
+        {
+          "root": 39,
+          "low": 39,
+          "high": 45,
+          "file": "f0ed805d30d9db76.wav",
+          "measuredHz": 77.5938,
+          "sha256": "d569915169c6e012815ec07bf24ca47eb124265d5ef45066c5e9f08ebdca09f2",
+          "bytes": 70638,
+          "originalFile": "sources/FingerBassYR SFZ+FLAC-20190930/samples/finger/D#.flac",
+          "originalSHA256": "f0ed805d30d9db76b59152162ea8d33cf43866b41b270ee9049243b501dcbc22"
+        }
+      ]
+    },
+    {
+      "id": "Soft drums",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "version": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "licenseFile": "a2010f343487-LICENSE.txt",
+      "licenseSHA256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "samples": [
+        {
+          "file": "56827fe9b55f282a.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Bass%20Drum%201/BDrumNew_hit_v2_rr1_Sum.wav",
+          "repositoryPath": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr1_Sum.wav",
+          "slot": "kick",
+          "sha256": "152f80981e7dc83f44d36e3a48503e5b3dc523f7723b02dfce7c425c07a0aeda",
+          "bytes": 70472,
+          "originalFile": "sources/kick.wav",
+          "originalSHA256": "56827fe9b55f282a0db851e242bc24660d339a0e358b182966aea047240c1136"
+        },
+        {
+          "file": "445dfee4836b775d.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitNS_v2_rr1_Mid.wav",
+          "repositoryPath": "Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr1_Mid.wav",
+          "slot": "snare",
+          "sha256": "1f021a8fee3e95275053ef28679310099ebd66920e82de2b4d12a9ff87e36b88",
+          "bytes": 38920,
+          "originalFile": "sources/snare.wav",
+          "originalSHA256": "445dfee4836b775d990f0aca47519b1c0bae8427a9eb9776866dc232fdb37aa2"
+        },
+        {
+          "file": "4e4dbb4ddbeea653.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_Close_rr1_Mid.wav",
+          "repositoryPath": "Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_Close_rr1_Mid.wav",
+          "slot": "hat",
+          "sha256": "99b27dc0229f4d9d32403bff6feabacaa0319bf989ea8433b4479a4b53dab2f6",
+          "bytes": 59258,
+          "originalFile": "sources/hat.wav",
+          "originalSHA256": "4e4dbb4ddbeea653f95c2c229685fd5966ed9492fb8489d89d19dbd864f1a6b4"
+        }
+      ]
+    },
+    {
+      "id": "Electric piano",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "version": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "licenseFile": "a2010f343487-LICENSE.txt",
+      "licenseSHA256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "samples": [
+        {
+          "file": "7578fbb7b8203d1c.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+          "repositoryPath": "Electrophones/TX81Z/FM Piano/FMPiano_C4_vl2.wav",
+          "root": 60,
+          "measuredHz": 261.46948,
+          "sha256": "ce43e9140eb0a75284ba9e500841c2131d7baec6089ec12666d0d4de10204c49",
+          "bytes": 70638,
+          "originalFile": "sources/fm-c4.wav",
+          "originalSHA256": "7578fbb7b8203d1cfdcff1f3cbb74f158e183d810faa52dfb3656114e33fa595"
+        },
+        {
+          "file": "b5d604f62d61b427.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav",
+          "repositoryPath": "Electrophones/TX81Z/FM Piano/FMPiano_C5_vl2.wav",
+          "root": 72,
+          "measuredHz": 522.97984,
+          "sha256": "0e44f30e796342157cae873092fdeb6a3186295732ac2d8b9d35e799e470c6b3",
+          "bytes": 70638,
+          "originalFile": "sources/fm-c5.wav",
+          "originalSHA256": "b5d604f62d61b427214a34bef34974a9cb0bc3ac216b16f1e7ebf6ab27969d40"
+        }
+      ]
+    },
+    {
+      "id": "Electric guitar",
+      "license": "CC0-1.0",
+      "source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "version": "2026-08-07",
+      "licenseFile": "a2010f343487-LICENSE.txt",
+      "licenseSHA256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "samples": [
+        {
+          "root": 67,
+          "low": 66,
+          "high": 69,
+          "file": "33366b0a25842dc4.wav",
+          "measuredHz": 391.83354,
+          "sha256": "66eb0c8b8f5e4bfd3232689007843856d7b8942e960e17c5552b94a707a3a210",
+          "bytes": 70638,
+          "originalFile": "sources/EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/G4_s6_01.flac",
+          "originalSHA256": "33366b0a25842dc439b3be5d1b31b31ba44674d3c39348fa6eff6e39d5bc6314"
+        },
+        {
+          "root": 71,
+          "low": 70,
+          "high": 72,
+          "file": "56823645bde6d2d4.wav",
+          "measuredHz": 493.47733,
+          "sha256": "a220a3d84ec407c420fc3d5a7cc30f8277b0282f2134f950813315b8dde13209",
+          "bytes": 70638,
+          "originalFile": "sources/EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/B4_s6_01.flac",
+          "originalSHA256": "56823645bde6d2d4571d9827800c5e6002bb9729918f63eebbbaa10036a9f78d"
+        },
+        {
+          "root": 74,
+          "low": 73,
+          "high": 76,
+          "file": "2c718b0225600266.wav",
+          "measuredHz": 588.25114,
+          "sha256": "aae5b5541680bc3cf6b14add935ff8577db005c54fcf3f48efc4e831b0738877",
+          "bytes": 70638,
+          "originalFile": "sources/EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/D5_s6_01.flac",
+          "originalSHA256": "2c718b0225600266bec188dc9d520d26169338b52e336404ad61eaff49043cce"
+        },
+        {
+          "root": 80,
+          "low": 77,
+          "high": 82,
+          "file": "4027b0d7f6cab7df.wav",
+          "measuredHz": 829.8175,
+          "sha256": "c51e4ed1194449054b57e637e76026c6011dca51abe565ed532b351e0e7c740f",
+          "bytes": 70638,
+          "originalFile": "sources/EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/G#5_s6_03.flac",
+          "originalSHA256": "4027b0d7f6cab7df8398d161ed3f86a51cb621bf9a9e01f922455285bd91a4f6"
+        }
+      ]
+    },
+    {
+      "id": "Flute",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "version": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "licenseFile": "36ffd9dc085d-LICENSE.txt",
+      "licenseSHA256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "samples": [
+        {
+          "file": "105a6dbced98de7a.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+          "repositoryPath": "Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+          "root": 72,
+          "measuredHz": 523.27362,
+          "sha256": "e3b9a2433f604f4203ee5cdd6502bb48c0f7801cecd54585f43cbce0306e8a24",
+          "bytes": 70740,
+          "originalFile": "sources/flute-source-c4.wav",
+          "originalSHA256": "105a6dbced98de7ae04a317bdd3ba1a5c6b90dc94034439b68cce6635e2781df"
+        },
+        {
+          "file": "b609d37fb577e2a0.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+          "repositoryPath": "Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+          "root": 76,
+          "measuredHz": 659.25278,
+          "sha256": "f8144ede44dca21221c57fee17e4bb0fbe1f090029404216c5cc783ce663e10d",
+          "bytes": 70740,
+          "originalFile": "sources/flute-source-e4.wav",
+          "originalSHA256": "b609d37fb577e2a0f64f20800fba4bed067151375349bf713c0d4e803f862580"
+        }
+      ]
+    },
+    {
+      "id": "Plucked strings",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "version": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "licenseFile": "a2010f343487-LICENSE.txt",
+      "licenseSHA256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "samples": [
+        {
+          "file": "752e4863fd3a0dad.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_C4_Main_Pluck_rr1.wav",
+          "repositoryPath": "Chordophones/Zithers/Psaltery, Bowed and Plucked/Pluck/BowedPsaltery_C4_Main_Pluck_rr1.wav",
+          "root": 72,
+          "measuredHz": 522.94417,
+          "sha256": "996579de22bf474717d480ea1a018de48d48b7742efb70163ea678efc1538e88",
+          "bytes": 70638,
+          "originalFile": "sources/psaltery-source-c4.wav",
+          "originalSHA256": "752e4863fd3a0dad6a9ee78099d2aed57e3bee7842fe67b4b360072886b6e200"
+        },
+        {
+          "file": "dde20bc47d52e8bf.wav",
+          "url": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_D4_Main_Pluck_rr1.wav",
+          "repositoryPath": "Chordophones/Zithers/Psaltery, Bowed and Plucked/Pluck/BowedPsaltery_D4_Main_Pluck_rr1.wav",
+          "root": 74,
+          "measuredHz": 587.75757,
+          "sha256": "3d21e5969aa8393fbe5789f6c80fbf664f0cbc191d8bfebf665dda4acc4b6b9b",
+          "bytes": 70638,
+          "originalFile": "sources/psaltery-source-d4.wav",
+          "originalSHA256": "dde20bc47d52e8bff451b3060b27f40e4568697402dc8bab5f63cca964f3d6b0"
+        }
+      ]
+    },
+    {
+      "id": "Upright bass",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "version": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "licenseFile": "36ffd9dc085d-LICENSE.txt",
+      "licenseSHA256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "samples": [
+        {
+          "file": "5591160a867b21ba.wav",
+          "root": 24,
+          "sha256": "54978757ac31877bba0c0693b1fa5226351dbb437da2e12e3324d51395972c2b",
+          "gitBlobSHA1": "46a4f947083669e7281be98b16c89b434529ea9e",
+          "originalFile": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+          "originalSHA256": "5591160a867b21ba193d601390c9e1f35ec8d5deb0de686a410d25a98a103b06",
+          "bytes": 67732
+        },
+        {
+          "file": "c88e632ac4f716d4.wav",
+          "root": 33,
+          "sha256": "990f98f36852c92533b8997b85f31fdd094f1f259b7da253fa99575b2ff107a2",
+          "gitBlobSHA1": "311a5027a127715530f1e723a21f7927d280d493",
+          "originalFile": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+          "originalSHA256": "c88e632ac4f716d4e85112d6ea5bbe2d27d67019296787c25d27178a9e5f18ac",
+          "bytes": 70638
+        },
+        {
+          "file": "58d70398829e87b9.wav",
+          "root": 47,
+          "sha256": "7b70c7e83f83b218e06c30dc8679d1a51979d909170530a90b25fea772ec6a00",
+          "gitBlobSHA1": "c5bfef7aaa68a98928f172b8572711ea6ce8975d",
+          "originalFile": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav",
+          "originalSHA256": "58d70398829e87b9bd3b43fb3d384d9bc3e0aa9bfe70175ec2f4e7a914226c8b",
+          "bytes": 70638
+        }
+      ]
+    },
+    {
+      "id": "Clarinet",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "version": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "licenseFile": "36ffd9dc085d-LICENSE.txt",
+      "licenseSHA256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "samples": [
+        {
+          "file": "7b189aa8a3a8f5fd.wav",
+          "root": 46,
+          "sha256": "24c41ffdc360303bfb711ffa1a0e3751a30a9a058e631fdcaa06038471cb9734",
+          "gitBlobSHA1": "8e204e51e6821182479ee9da0524bbd9de881a56",
+          "originalFile": "Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr1_sum.wav",
+          "originalSHA256": "7b189aa8a3a8f5fd1d08152d7377c7d2fdc8f490b97360b8194b4f3e606c3743",
+          "bytes": 24942
+        },
+        {
+          "file": "502b786af28107bd.wav",
+          "root": 58,
+          "sha256": "34d15e3c52552901e4abae834419b30f0e44b84968607d63fa9d8675584fe805",
+          "gitBlobSHA1": "1d64739ac14897f9bed78f0f817641e37446aec0",
+          "originalFile": "Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr1_sum.wav",
+          "originalSHA256": "502b786af28107bde66d78a000edc14705f512dc1aa07bc03de4ff1bccf1d729",
+          "bytes": 22428
+        }
+      ]
+    }
+  ]
+}
